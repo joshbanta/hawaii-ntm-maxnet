@@ -22,7 +22,7 @@ Required fields are `category`, `Longitude`, `Latitude` and `NTM_TAXA_1` through
 
 Provide the original aligned predictor rasters under `current/` in each run directory. Preserve the study grid, mask, names, layer order and CRS. Use the original pooled background grid for `all species`. The four directories ending in `climate only` use five predictors. The other four species directories use 15. Future projections are outside this analysis.
 
-The [preparation and screening utilities](Supporting_scripts/Preparation_and_screening/) are archived supporting code. Run relevant sections in separate data folders. The Pearson script expects candidate rasters in the working directory and the VIF script processes raster subdirectories. The exact sequence of historical raster preparation steps and the original complete correlation matrix are unavailable. Downloading contemporary source files may yield different grids or values.
+The [preparation and screening utilities](Supporting_scripts/Preparation_and_screening/) are archived supporting code. Run relevant sections in separate data folders. The Pearson script expects candidate rasters in the working directory and the VIF script processes raster subdirectories. The [Pearson correlation matrix](Hawaii_NTM_Pearson_Correlations.xlsx) contains the archived coefficients for the 33 manuscript predictors. The exact sequence of historical raster preparation steps is unavailable. Downloading contemporary source files may yield different grids or values.
 
 ## 3. Generate the shared background and fit the eight models
 

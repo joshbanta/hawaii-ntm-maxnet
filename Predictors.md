@@ -1,6 +1,6 @@
 # Candidate predictors and selection decisions
 
-The first eight fields of the Table S1 audit provide the lookup for the postprocessing scripts. Keep the column order when editing. These notes describe the recorded decisions. The complete initial correlation matrix is unavailable here.
+The first eight fields of the Table S1 audit provide the lookup for the postprocessing scripts. Keep the column order when editing. These notes describe the recorded decisions. The [Pearson correlation matrix](Hawaii_NTM_Pearson_Correlations.xlsx) includes all 33 candidate predictors in Supplementary Table S1.
 
 | Group | Predictor code | Predictor | Units | Final model status | Selection note | Definition / derivation | Original source |
 | --- | --- | --- | --- | --- | --- | --- | --- |

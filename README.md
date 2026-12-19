@@ -7,6 +7,7 @@ Analysis code and aggregate results for four species and two predictor sets. The
 | [Model results](Model_results.md) | Occurrence counts, selected settings, discrimination, test gains and area estimates |
 | [Diagnostics](Diagnostics.md) | Fold allocation, metrics by fold, means, sample standard deviations and final variance inflation factors |
 | [Predictors](Predictors.md) | Definitions, source information and selection decisions for the 33 candidate predictors |
+| [Pearson correlation matrix](Hawaii_NTM_Pearson_Correlations.xlsx) | Pairwise correlations for all 33 candidate predictors in Supplementary Table S1 (Excel) |
 | [Study methods](Methods.md) | Occurrence extraction, background sampling, validation and manuscript table numbering |
 | [Reproduction guide](Reproduction.md) | Inputs, dependencies, working directories and execution order |
 
