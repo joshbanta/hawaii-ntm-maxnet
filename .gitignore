@@ -1,0 +1,34 @@
+# Keep generated data and model artifacts private.
+*.[cC][sS][vV]
+*.tsv
+*.xls*
+*.rds
+*.RDS
+*.RData
+*.rda
+*.gpkg*
+*.shp
+*.shx
+*.dbf
+*.geojson
+*.asc
+*.tif*
+*.png
+*.pdf
+*.zip
+*.log
+*.html
+*.Rhistory
+.Rproj.user/
+.Renviron
+.env
+.DS_Store
+__pycache__/
+Hawaii_private*/
+Hawaii_corrected_*/
+maxent models/
+current/
+future/
+results*/
+paper_outputs/
+reference_data/
